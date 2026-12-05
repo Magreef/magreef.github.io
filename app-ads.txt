@@ -11,4 +11,4 @@
 #
 # Comment lines starting with '#' are ignored by the crawler.
 
-google.com, pub-7931735683082548, DIRECT, f08c47fec0942fa0
+google.com, pub-1393058394862307, DIRECT, f08c47fec0942fa0
