@@ -1,0 +1,14 @@
+# app-ads.txt — authorized sellers of this app's ad inventory (IAB spec v1.1)
+#
+# AdMob verifies this file by fetching:
+#     https://<developer website domain from the Play Store listing>/app-ads.txt
+# It must be plain text, UTF-8, served with HTTP 200 from the DOMAIN ROOT
+# (no redirects, no "www." → apex mismatch, no /repo/ sub-path).
+#
+# Replace pub-XXXXXXXXXXXXXXXX with the publisher id from the AdMob console
+# (AdMob → Apps → app-ads.txt tab shows the exact line to copy). Google's
+# certification authority id f08c47fec0942fa0 is fixed and must not change.
+#
+# Comment lines starting with '#' are ignored by the crawler.
+
+google.com, pub-1393058394862307, DIRECT, f08c47fec0942fa0
