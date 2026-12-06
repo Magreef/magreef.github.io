@@ -8,11 +8,11 @@
 <meta name="description" content="Политика конфиденциальности приложения Smart Remote for LG TV (com.magr.lgremote): локальная работа с телевизором, Google AdMob, GDPR/UMP. Privacy Policy in English and Russian.">
 <!--
   Публикационная памятка / Publication note:
-  перед публикацией замените плейсхолдеры nnmagreef@gmail.com и
-  https://example.com/smart-remote-lg/privacy-policy на реальные значения.
-  Одни и те же значения задаются в local.properties:
-    privacy.contact.email=...
-    privacy.policy.url=...
+  опубликованные значения уже подставлены: nnmagreef@gmail.com и
+  https://magreef.github.io/privacy-policy.html.
+  Те же значения задаются в local.properties:
+    privacy.contact.email=nnmagreef@gmail.com
+    privacy.policy.url=https://magreef.github.io/privacy-policy.html
   Они попадают в приложение через BuildConfig (экран «О приложении»).
   Источник текста: PRIVACY_POLICY.md — держите оба файла синхронными.
 -->
@@ -91,6 +91,9 @@
     color: var(--ink);
   }
   .lang-nav a:hover { border-color: var(--accent); color: var(--accent); }
+  .back { margin: 0 0 12px; font-size: .86rem; }
+  .back a { text-decoration: none; color: var(--muted); }
+  .back a:hover { color: var(--accent); }
   main { padding: 8px 20px 64px; }
   article {
     background: var(--card);
@@ -125,6 +128,7 @@
 
 <header>
   <div class="wrap">
+    <p class="back"><a href="./">← Magreef</a></p>
     <h1>Политика конфиденциальности<br><span lang="en">Privacy Policy</span></h1>
     <ul class="meta">
       <li><strong>Приложение / App:</strong> Smart Remote for LG TV (<code>com.magr.lgremote</code>)</li>

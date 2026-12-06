@@ -5,9 +5,9 @@
 # It must be plain text, UTF-8, served with HTTP 200 from the DOMAIN ROOT
 # (no redirects, no "www." → apex mismatch, no /repo/ sub-path).
 #
-# Replace pub-XXXXXXXXXXXXXXXX with the publisher id from the AdMob console
-# (AdMob → Apps → app-ads.txt tab shows the exact line to copy). Google's
-# certification authority id f08c47fec0942fa0 is fixed and must not change.
+# Publisher id below is the one from the AdMob console (AdMob → Apps →
+# app-ads.txt tab). Google's certification authority id f08c47fec0942fa0 is
+# fixed and must not change.
 #
 # Comment lines starting with '#' are ignored by the crawler.
 
